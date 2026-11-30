@@ -1,5 +1,7 @@
 # Seedance Motion Control API examples
 
+> **Seedance 3.0 API (Seedance 3 API):** the [Seedance 3.0 API developer guide](https://github.com/Anil-matcha/Seedance-3-API) is the place to follow Seedance 3 access through [MuAPI](https://muapi.ai/seedance-3), which currently lists it as coming soon. Get a MuAPI key at [muapi.ai/access-keys](https://muapi.ai/access-keys). Seedance 3.0 Spicy has not been announced; Seedance 2.5 and 2 work today.
+
 Recast the performers in an existing video while keeping its motion, choreography, blocking, camera work, and location. This repository documents the five Seedance Motion Control endpoints available through the [Muapi API](https://muapi.ai): Seedance 2 and 2.5, plus intl and spicy variants.
 
 <!-- seedance-3-seo -->
