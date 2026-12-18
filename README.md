@@ -22,6 +22,7 @@ Recast the performers in an existing video while keeping its motion, choreograph
 ## Related Projects
 
 - [Awesome AI Video Models](https://github.com/Anil-matcha/awesome-ai-video-models) — compare video generation models and APIs.
+- [Seedance 2.6 API](https://github.com/Anil-matcha/Seedance-2.6-API) — see also: the Seedance 2.6 API guide (six modes, 720p/1080p/4K, 4–30 sec, native audio) on [Muapi](https://muapi.ai/seedance-2.6).
 - [Muapi](https://muapi.ai) — one API for generative media models.
 
 ## What this repo covers
